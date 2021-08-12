@@ -1,0 +1,36 @@
+Hi, how are you, I hope you are fine
+Here I have a bot on discord
+which is called DGH BOT V2, Yes, the name is hard to explain hehe.
+Both DGH BOT have Interesting Commands,
+
+DGH BOT is a multipurpose bot including awesome features like Moderation, Leveling System, Welcoming, Search, Miscellaneous and other commands!
+
+DGH BOT Alone Using Discord.js, and More Complicated
+
+DGH BOT Has a Slash command, not much, but it's more useful and simple.
+
+DGH BOT Has Chat-bot,
+He can talk by himself 🗿.
+
+DGH BOT Has Command Music,
+The sound is good and smooth, doesn't use lavalink / other
+
+DGH BOT Has a Dashboard / Website Like Mee6, Dyon, bot bots that use Dashboard,
+The website features are not too many, only prefix and channel settings.
+Maybe I'll add something more useful
+
+DGH BOT Uses English, Can Be Used, Easy To Use.
+
+Yes, surely you want to be better right?
+You Ask, We Make.
+
+***
+Oh yes Now Discord.js Update v12 to v13
+Yes, it's the latest version. Maybe I will update all commands on our bot. We will update everything.
+
+And We will limit Bugs / Errors in the command
+
+Ok, maybe this is the explanation, sorry if our writing is wrong or doesn't understand, because we are Malaysians, not Americans.
+Sorry if there are many shortcomings and mistakes.
+
+I'm Sintya and see you soon again
