@@ -1,6 +1,6 @@
 Hi, how are you, I hope you are fine
 Here I have a bot on discord
-which is called DGH BOT V2, Yes, the name is hard to explain hehe.
+which is called DGH BOT, Yes, the name is hard to explain hehe.
 Both DGH BOT have Interesting Commands,
 
 DGH BOT is a multipurpose bot including awesome features like Moderation, Leveling System, Welcoming, Search, Miscellaneous and other commands!
@@ -25,7 +25,7 @@ Yes, surely you want to be better right?
 You Ask, We Make.
 
 ***
-Oh yes Now Discord.js Update v12 to v13
+Oh yes Now Discord.js Update v13 to v14
 Yes, it's the latest version. Maybe I will update all commands on our bot. We will update everything.
 
 And We will limit Bugs / Errors in the command
